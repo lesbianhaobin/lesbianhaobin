@@ -7,7 +7,7 @@
 
 <p align="center">i hide very freely sorry if im sitting on someone // my atabook might hurt some people,its not like bright colors but its alot
 
-  <img width="513" height="680" alt="awful renjun photo" src="https://github.com/user-attachments/assets/4e6c18d9-d0af-463b-8fd8-994f4f074560" />
+  <img width="50" height="50" alt="awful renjun photo" src="https://github.com/user-attachments/assets/4e6c18d9-d0af-463b-8fd8-994f4f074560" />
 
 
 
