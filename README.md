@@ -5,7 +5,7 @@
 
 <p align="center">i like persona 2/4 & kpop (zb1+a2b stayc loona yena and more)
 
-<p align="center">i hide very freely sorry if im sitting on someone // my atabook might hurt some peoples eye be  careful its not like bright colors but its alot
+<p align="center">i hide very freely sorry if im sitting on someone // my atabook might hurt some people,its not like bright colors but its alot
 
 
 
